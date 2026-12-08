@@ -17,7 +17,7 @@ const awards: Award[] = [
     event: "Jordan Collegiate Programming Contest",
     title: "JCPC 2025 – 6th Place",
     description:
-      "Secured a top-10 national ranking, placing 6th out of 96 competing teams across the kingdom.",
+      "Secured a top-6 national ranking, placing 6th out of 96 competing teams across the kingdom.",
     image: "/awards/jcpc-2025.jpg",
     imagePosition: "object-center",
     certificate: "/certificates/jcpc-2025.pdf",
